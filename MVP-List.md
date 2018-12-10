@@ -43,3 +43,7 @@ This Robinhood clone is a single-page application that allows users to buy and s
   * Sufficient styling
 ### 7. Production README (12/20/2018 -- 0.5 days)
 ### 8. More to come -- if time permits
+  * Different types of transactions
+  * Cryptocurrency
+  * Dark theme
+  * Pie charts

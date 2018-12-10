@@ -1,4 +1,4 @@
-Welcome to the `Everdeen` wiki!
+Welcome to the Everdeen wiki!
 
 # Everdeen - Design Documents
 

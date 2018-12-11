@@ -7,6 +7,9 @@
 ### `users`
   * `POST /api/users` - sign up
 
+### `portfolios`
+  * `GET /api/portfolios` - returns all of the current user's portfolios
+
 ### `session`
   * `POST /api/session` - log in
   * `DELETE /api/session` - log out

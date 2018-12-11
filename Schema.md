@@ -16,44 +16,45 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-## Balances
+## `Deposits`
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null. indexed, foreign_key |
-| `balance`         | float     | not null
+| `user_id`         | integer   | not null, indexed, foreign_key |
+| `amount`          | float     | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`
 + index on `user_id`
++ `created_at` represents the time a deposit was made
 
 ## `Transactions`
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null. indexed, foreign_key |
-| `stock_symbol`    | string    | not null, indexed              |
+| `user_id`         | integer   | not null, indexed, foreign_key |
+| `ticker_symbol`   | string    | not null, indexed              |
 | `num_shares`      | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`
 + index on `user_id`
-+ index on `stock_symbol`
++ index on `ticker_symbol`
++ `created_at` represents the time a transaction was made
 
 ## `Watches`
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null. indexed, foreign_key |
-| `stock_symbol`    | string    | not null, indexed              |
+| `user_id`         | integer   | not null, indexed, foreign_key |
+| `ticker_symbol`   | string    | not null, indexed              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`
-+ index on `user_id`
-+ index on `stock_symbol`
++ index on `[ticker_symbol, user_id], unique: true` (users cannot add a stock to their watchlist more than once)

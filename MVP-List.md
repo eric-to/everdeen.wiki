@@ -14,9 +14,9 @@ Below are my proposed minimum viable product for each day of this 10-day endeavo
 ***
 ### 3. Dashboard and Portfolio (12/13/2018 -- 2 days)
   * Logged in users have a private dashboard
-    * The dashboard contains a chart that shows the user's current portfolio value (and previous history)
+    * The dashboard contains a chart that shows the user's current portfolio value and previous portfolio values
   * The sidebar contains the user's owned stocks and stock watchlist
-  * Users have a newsfeed, which displays a number of recent articles on the bottom of the page
+  * Users have a newsfeed, which displays a number of recent stock-related articles on the bottom of the page
   * Adequate and appropriate seeds to demonstrate the feature
   * Smooth, bug-free navigation
   * Adequate styling
@@ -27,6 +27,7 @@ Below are my proposed minimum viable product for each day of this 10-day endeavo
     * Stock prices reflect real-time data
     * The stock's company and related info is shown beneath the stock chart
   * The newsfeed is updated to show articles related to the stock's company or industry
+  * Adequate and appropriate seeds to demonstrate the feature
   * Smooth, bug-free navigation
   * Adequate styling
 ***
@@ -48,6 +49,7 @@ Below are my proposed minimum viable product for each day of this 10-day endeavo
     * Matched results are listed beneath the search bar as the user types
       * Results are clickable and lead the user to a stock's info/show page
     * The user is directed to the first matched stock's info/show page upon hitting `enter` (default behavior)
+  * Adequate and appropriate seeds to demonstrate the feature
   * Smooth, bug-free navigation
   * Adequate styling
 ***

@@ -1,3 +1,5 @@
+## MVP List
+
 Everdeen, a Robinhood clone, is a pseudo-investing application that allows users to practice buying and selling stocks with no risk involved.
 
 Below are my proposed minimum viable product for each day of this 10-day endeavor.

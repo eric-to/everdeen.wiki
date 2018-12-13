@@ -2,7 +2,7 @@ Welcome to the Everdeen wiki!
 
 # Everdeen - Design Documents
 
-[Everdeen Live](https://github.com/eric-to/everdeen/wiki)
+[Everdeen Live](https://everdeen-app.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
